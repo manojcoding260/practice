@@ -3,6 +3,7 @@
 *.key
 practice.py
 pyrefly.toml
+camera_practice
 # Dependency folders
 node_modules/
 venv/
@@ -16,4 +17,10 @@ build/
 .DS_Store
 Thumbs.db
 
-#
+#Camera
+Camera/
+camera_practice
+
+#Password
+Password/
+
