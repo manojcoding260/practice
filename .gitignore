@@ -1,26 +1,27 @@
 # Secrets and environment files
 .env
+.env.*
 *.key
+Password/
+/Password/
+
+# Scratch / local tooling (remove if you want these tracked)
 practice.py
 pyrefly.toml
 camera_practice
-# Dependency folders
+Camera/
+
+# Dependencies & caches
 node_modules/
 venv/
+.venv/
 __pycache__/
+*.py[cod]
 
 # Build output
 dist/
 build/
 
-# OS/editor files
+# OS / editor files
 .DS_Store
 Thumbs.db
-
-#Camera
-Camera/
-camera_practice
-
-#Password
-Password/
-
