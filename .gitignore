@@ -1,7 +1,11 @@
 /Camera/camera_practice.py
-
-
+.venv/
+.vscode/
+src/
 # Scratch / local tooling (remove if you want these tracked)
 practice.py
 pyrefly.toml
-
+.python-version
+pyproject.toml
+uv.lock
+README.md
